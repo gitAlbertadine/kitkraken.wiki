@@ -1,7 +1,7 @@
 # Welcome to the kitkraken wiki!
-* first
+* first:
 this is my first wiki test
-* second
+* second:
 this is my first wiki test
-* third
+* third:
 this is my first wiki test
