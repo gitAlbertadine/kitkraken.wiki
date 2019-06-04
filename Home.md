@@ -5,4 +5,5 @@ this is my first wiki test
 this is my first wiki test
 * third:
 this is my first wiki test
-**forth**
+* forth:
+hi my friend
